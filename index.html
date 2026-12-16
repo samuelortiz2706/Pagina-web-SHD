@@ -240,10 +240,165 @@
          ===================================================== -->
     <section class="view" id="productos" data-view hidden>
       <div class="page-head">
-        <div class="container"><p class="eyebrow">SHD Monitors</p><h1 class="page-head__title">Productos</h1></div>
+        <div class="container"><p class="eyebrow">Monitores SHD</p><h1 class="page-head__title">Productos</h1></div>
         <div class="stripe" aria-hidden="true"></div>
       </div>
-      <div class="band band--light"><div class="container placeholder">Contenido próximamente.</div></div>
+      <!-- Modelos (tarjetas). Para agregar un modelo: copiar un <article class="product-card">
+           y su ficha <article class="spec-sheet"> más abajo, y poner las fotos en assets/img/productos/ -->
+      <div class="band band--light">
+        <div class="container">
+          <h2 class="section-title reveal">Nuestros monitores</h2>
+          <div class="products">
+            <article class="product-card reveal">
+              <a class="product-card__media" href="#ficha-shd-15" aria-label="Ver ficha técnica de SHD 15">
+                <picture>
+                  <source srcset="assets/img/productos/shd-15.webp" type="image/webp">
+                  <img src="assets/img/productos/shd-15.jpg" alt="Monitores SHD 15 con cápsula verde y diseño de bandera" width="900" height="900">
+                </picture>
+              </a>
+              <div class="product-card__body">
+                <h3>SHD 15</h3>
+                <p class="product-card__sub">Monitor in-ear profesional de driver único</p>
+                <p class="price">$1.500.000 <small>No incluye IVA</small></p>
+                <a class="product-card__link" href="#ficha-shd-15">Ver ficha técnica</a>
+              </div>
+            </article>
+            <article class="product-card reveal">
+              <a class="product-card__media" href="#ficha-shd-25" aria-label="Ver ficha técnica de SHD 25">
+                <picture>
+                  <source srcset="assets/img/productos/shd-25.webp" type="image/webp">
+                  <img src="assets/img/productos/shd-25.jpg" alt="Monitores SHD 25 negros con logo SHD sobre fondo rojo" width="900" height="900">
+                </picture>
+              </a>
+              <div class="product-card__body">
+                <h3>SHD 25</h3>
+                <p class="product-card__sub">Monitor in-ear profesional de 2 vías</p>
+                <p class="price">$2.400.000 <small>No incluye IVA</small></p>
+                <a class="product-card__link" href="#ficha-shd-25">Ver ficha técnica</a>
+              </div>
+            </article>
+            <article class="product-card reveal">
+              <a class="product-card__media" href="#ficha-shd-35" aria-label="Ver ficha técnica de SHD 35">
+                <picture>
+                  <source srcset="assets/img/productos/shd-35.webp" type="image/webp">
+                  <img src="assets/img/productos/shd-35.jpg" alt="Monitores SHD 35 rojos con placa blanca y logo SHD" width="900" height="900">
+                </picture>
+              </a>
+              <div class="product-card__body">
+                <h3>SHD 35</h3>
+                <p class="product-card__sub">Monitor in-ear profesional de 3 vías</p>
+                <p class="price">$3.200.000 <small>No incluye IVA</small></p>
+                <a class="product-card__link" href="#ficha-shd-35">Ver ficha técnica</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fichas técnicas completas -->
+      <div class="band band--dark">
+        <div class="container">
+          <h2 class="section-title section-title--light reveal">Fichas técnicas</h2>
+          <div class="spec-sheets">
+          <article class="spec-sheet reveal" id="ficha-shd-15">
+            <figure class="spec-sheet__media">
+                <picture>
+                  <source srcset="assets/img/productos/shd-15.webp" type="image/webp">
+                  <img src="assets/img/productos/shd-15.jpg" alt="Monitores SHD 15 con cápsula verde y diseño de bandera" width="900" height="900" loading="lazy">
+                </picture>
+            </figure>
+            <div class="spec-sheet__body">
+              <p class="eyebrow eyebrow--dark">Ficha técnica</p>
+              <h2 class="spec-sheet__title">SHD 15</h2>
+              <p class="spec-sheet__sub">Monitor in-ear profesional de driver único</p>
+              <h3 class="spec-sheet__label">Especificaciones</h3>
+              <dl class="specs">
+                  <div><dt>Tipo</dt><dd>Monitor in-ear (IEM) de ajuste universal</dd></div>
+                  <div><dt>Driver</dt><dd>1 dinámico de 10 mm, diafragma PEEK con recubrimiento de titanio</dd></div>
+                  <div><dt>Respuesta de frecuencia</dt><dd>20 Hz – 14,5 kHz</dd></div>
+                  <div><dt>Aislamiento</dt><dd>−26 dB pasivo</dd></div>
+                  <div><dt>Impedancia</dt><dd>17,5 Ω @ 1 kHz</dd></div>
+                  <div><dt>Sensibilidad</dt><dd>115 dB SPL @ 1 mW</dd></div>
+                  <div><dt>Conector</dt><dd>Conector con giro de 360°</dd></div>
+                  <div><dt>Plug</dt><dd>3,5 mm</dd></div>
+                  <div><dt>Cable</dt><dd>Desmontable</dd></div>
+              </dl>
+              <div class="spec-sheet__price">
+                <span>Precio</span>
+                <p class="price price--lg">$1.500.000 <small>No incluye IVA</small></p>
+              </div>
+            </div>
+          </article>
+          <article class="spec-sheet reveal" id="ficha-shd-25">
+            <figure class="spec-sheet__media">
+                <picture>
+                  <source srcset="assets/img/productos/shd-25.webp" type="image/webp">
+                  <img src="assets/img/productos/shd-25.jpg" alt="Monitores SHD 25 negros con logo SHD sobre fondo rojo" width="900" height="900" loading="lazy">
+                </picture>
+            </figure>
+            <div class="spec-sheet__body">
+              <p class="eyebrow eyebrow--dark">Ficha técnica</p>
+              <h2 class="spec-sheet__title">SHD 25</h2>
+              <p class="spec-sheet__sub">Monitor in-ear profesional de 2 vías</p>
+              <h3 class="spec-sheet__label">Especificaciones</h3>
+              <dl class="specs">
+                  <div><dt>Tipo</dt><dd>Monitor in-ear (IEM) a la medida (custom)</dd></div>
+                  <div><dt>Drivers</dt><dd>2 de armadura balanceada (graves + agudos), crossover de 2 vías</dd></div>
+                  <div><dt>Respuesta de frecuencia</dt><dd>20 Hz – 15,5 kHz</dd></div>
+                  <div><dt>Aislamiento</dt><dd>−26 dB pasivo</dd></div>
+                  <div><dt>Impedancia</dt><dd>18 Ω @ 1 kHz</dd></div>
+                  <div><dt>Sensibilidad</dt><dd>110 dB SPL @ 1 mW</dd></div>
+                  <div><dt>Conector</dt><dd>Conector con giro de 360°</dd></div>
+                  <div><dt>Plug</dt><dd>3,5 mm</dd></div>
+                  <div><dt>Cable</dt><dd>Desmontable, trenzado, con gancho de oreja</dd></div>
+              </dl>
+              <div class="spec-sheet__price">
+                <span>Precio</span>
+                <p class="price price--lg">$2.400.000 <small>No incluye IVA</small></p>
+              </div>
+            </div>
+          </article>
+          <article class="spec-sheet reveal" id="ficha-shd-35">
+            <figure class="spec-sheet__media">
+                <picture>
+                  <source srcset="assets/img/productos/shd-35.webp" type="image/webp">
+                  <img src="assets/img/productos/shd-35.jpg" alt="Monitores SHD 35 rojos con placa blanca y logo SHD" width="900" height="900" loading="lazy">
+                </picture>
+            </figure>
+            <div class="spec-sheet__body">
+              <p class="eyebrow eyebrow--dark">Ficha técnica</p>
+              <h2 class="spec-sheet__title">SHD 35</h2>
+              <p class="spec-sheet__sub">Monitor in-ear profesional de 3 vías</p>
+              <h3 class="spec-sheet__label">Especificaciones</h3>
+              <dl class="specs">
+                  <div><dt>Tipo</dt><dd>Monitor in-ear (IEM) a la medida (custom)</dd></div>
+                  <div><dt>Drivers</dt><dd>3 de armadura balanceada (graves, medios y agudos), crossover de 3 vías</dd></div>
+                  <div><dt>Respuesta de frecuencia</dt><dd>20 Hz – 16 kHz</dd></div>
+                  <div><dt>Aislamiento</dt><dd>−26 dB pasivo</dd></div>
+                  <div><dt>Impedancia</dt><dd>20 Ω @ 1 kHz</dd></div>
+                  <div><dt>Sensibilidad</dt><dd>124 dB SPL @ 1 mW</dd></div>
+                  <div><dt>Conector</dt><dd>Conector con giro de 360°</dd></div>
+                  <div><dt>Plug</dt><dd>3,5 mm</dd></div>
+                  <div><dt>Cable</dt><dd>Desmontable, cobre bañado en plata, 4 hilos trenzados</dd></div>
+              </dl>
+              <div class="spec-sheet__price">
+                <span>Precio</span>
+                <p class="price price--lg">$3.200.000 <small>No incluye IVA</small></p>
+              </div>
+            </div>
+          </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Próximamente -->
+      <div class="cta">
+        <div class="container cta__inner reveal">
+          <h2 class="cta__title">Próximamente</h2>
+          <p class="cta__text">Pronto encontrarás más audífonos para elegir.</p>
+          <a class="btn btn--yellow" href="#monitores-a-la-medida" data-link>Cómo se hacen</a>
+        </div>
+      </div>
     </section>
 
     <section class="view" id="galeria" data-view hidden>
