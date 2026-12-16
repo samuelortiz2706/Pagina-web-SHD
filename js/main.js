@@ -52,6 +52,24 @@
     }
   }
 
+  /* ---------- Protector personalizable: talla y reducción ---------- */
+  const protForm = document.getElementById("protector-form");
+  if (protForm) {
+    const updateProtector = () => {
+      const talla = protForm.querySelector('input[name="talla"]:checked');
+      const filtro = protForm.querySelector('input[name="filtro"]:checked');
+      if (!talla || !filtro) return;
+      const uso = filtro.dataset.use || "";
+      document.getElementById("filtro-uso").textContent =
+        "Ideal para: " + uso.charAt(0).toLowerCase() + uso.slice(1) + ".";
+      document.getElementById("protector-resumen").textContent =
+        "Tu selección: talla " + talla.value + " · " + filtro.value;
+    };
+    protForm.addEventListener("change", updateProtector);
+    protForm.addEventListener("submit", (e) => e.preventDefault());
+    updateProtector();
+  }
+
   /* ---------- Subopciones (pestañas internas, ej. Soporte) ---------- */
   function showSubpanel(id) {
     const panel = document.getElementById(id);
