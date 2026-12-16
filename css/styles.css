@@ -640,10 +640,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   display: grid;
   place-items: center;
 }
-.microscope { width: min(100%, 380px); height: auto; filter: drop-shadow(0 24px 40px rgba(0, 98, 204, .28)); }
-.ms-badge { fill: var(--c-accent); }
-.ms-glyph { fill: var(--c-white); }
-.ms-arm { fill: none; stroke: var(--c-white); stroke-width: 13; stroke-linecap: round; }
+.microscope { width: min(100%, 400px); height: auto; filter: drop-shadow(0 20px 30px rgba(0, 98, 204, .18)); }
 @media (prefers-reduced-motion: no-preference) {
   .microscope { animation: float 6s ease-in-out infinite; }
   @keyframes float { 50% { transform: translateY(-8px); } }

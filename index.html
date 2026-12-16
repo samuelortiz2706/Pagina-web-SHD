@@ -635,25 +635,12 @@
                 </p>
               </div>
 
-              <!-- Ilustración: microscopio estilo logo (SVG plano, un solo color sobre círculo azul) -->
-              <figure class="support__art reveal reveal--delay" aria-hidden="true">
-                <svg viewBox="0 0 200 200" class="microscope">
-                  <circle cx="100" cy="100" r="100" class="ms-badge"/>
-                  <g class="ms-glyph">
-                    <!-- tubo con ocular y objetivo -->
-                    <g transform="rotate(-30 96 74)">
-                      <rect x="84" y="34" width="24" height="60" rx="5"/>
-                      <rect x="79" y="25" width="34" height="11" rx="4"/>
-                      <rect x="89" y="96" width="14" height="10" rx="2"/>
-                    </g>
-                    <!-- brazo -->
-                    <path d="M126 150 C 148 130, 146 96, 118 80" class="ms-arm"/>
-                    <!-- platina -->
-                    <rect x="54" y="120" width="66" height="10" rx="5"/>
-                    <!-- base -->
-                    <rect x="50" y="148" width="100" height="13" rx="6.5"/>
-                  </g>
-                </svg>
+              <!-- Ilustración: microscopio (imagen en assets/img/soporte/) -->
+              <figure class="support__art reveal reveal--delay">
+                <picture>
+                  <source srcset="assets/img/soporte/microscopio.webp" type="image/webp">
+                  <img class="microscope" src="assets/img/soporte/microscopio.png" alt="" width="512" height="512" loading="lazy">
+                </picture>
               </figure>
             </div>
           </div>
