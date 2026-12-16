@@ -102,16 +102,16 @@
       const data = new FormData(contactForm);
       const get = (k) => String(data.get(k) || "").trim();
 
-      // Validar campos obligatorios
+      // Validar campos obligatorios (solo el nombre)
       let firstInvalid = null;
-      ["nombre", "mensaje"].forEach((k) => {
+      ["nombre"].forEach((k) => {
         const input = contactForm.elements[k];
         const empty = !get(k);
         input.closest(".field").classList.toggle("is-invalid", empty);
         if (empty && !firstInvalid) firstInvalid = input;
       });
       if (firstInvalid) {
-        setStatus("Completa tu nombre y el mensaje.", "error");
+        setStatus("Escribe tu nombre.", "error");
         firstInvalid.focus();
         return;
       }
@@ -119,9 +119,8 @@
       const lines = [
         "Hola SHD, soy " + get("nombre") + (get("ciudad") ? " (" + get("ciudad") + ")" : "") + ".",
         "Me interesa: " + get("interes") + ".",
-        "",
-        get("mensaje"),
       ];
+      if (get("mensaje")) lines.push("", get("mensaje"));
       const text = lines.join("\n");
       const number = (contactForm.dataset.whatsapp || "").replace(/\D/g, "");
 
