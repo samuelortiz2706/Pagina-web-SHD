@@ -607,7 +607,7 @@
               </fieldset>
 
               <p class="pdp__summary" id="protector-resumen" aria-live="polite">Tu selección: talla Pequeña · −19 dB Estándar</p>
-              <a class="btn btn--accent pdp__cta" href="#contacto" id="protector-cta">Cotizar mi protector</a>
+              <a class="btn btn--accent pdp__cta" href="#contact-form" id="protector-cta">Cotizar mi protector</a>
             </form>
           </article>
 
@@ -831,7 +831,63 @@
         <div class="container"><p class="eyebrow">SHD Monitors</p><h1 class="page-head__title">Contacto</h1></div>
         <div class="stripe" aria-hidden="true"></div>
       </div>
-      <div class="band band--light"><div class="container placeholder">Contenido próximamente.</div></div>
+      <div class="band band--light">
+        <div class="container">
+          <div class="contact">
+            <div class="contact__info reveal">
+              <p class="eyebrow eyebrow--dark">Hablemos</p>
+              <h2 class="section-title section-title--left">Escríbenos</h2>
+              <p class="lead">
+                Cuéntanos qué necesitas: monitores a la medida, un protector auditivo o el mantenimiento
+                de tus in-ears. Llena el formulario y te abrimos WhatsApp con el mensaje listo para enviar.
+              </p>
+              <ul class="channels">
+                <li>
+                  <a class="channel" href="https://www.instagram.com/audioservix_shd/" target="_blank" rel="noopener">
+                    <span class="channel__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg></span>
+                    <span><strong>Instagram</strong>@audioservix_shd</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- ============================================================
+                 NÚMERO DE WHATSAPP: PENDIENTE
+                 Escríbelo en data-whatsapp, solo números y con el indicativo del país,
+                 sin +, espacios ni guiones. Ej. Colombia: data-whatsapp="573001234567"
+                 Mientras esté vacío, el formulario muestra un aviso en vez de abrir WhatsApp.
+                 ============================================================ -->
+            <form class="contact-form reveal reveal--delay" id="contact-form" data-whatsapp="" novalidate>
+              <div class="field">
+                <label for="cf-nombre">Nombre</label>
+                <input id="cf-nombre" name="nombre" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="cf-ciudad">Ciudad <span>(opcional)</span></label>
+                <input id="cf-ciudad" name="ciudad" type="text" autocomplete="address-level2">
+              </div>
+              <div class="field">
+                <label for="cf-interes">¿Qué te interesa?</label>
+                <select id="cf-interes" name="interes">
+                  <option>Monitores a la medida</option>
+                  <option>Protector auditivo</option>
+                  <option>Reparación y mantenimiento</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="cf-mensaje">Mensaje</label>
+                <textarea id="cf-mensaje" name="mensaje" rows="5" required></textarea>
+              </div>
+              <p class="contact-form__status" id="cf-status" role="status" aria-live="polite"></p>
+              <button class="btn btn--accent btn--icon contact-form__submit" type="submit">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.6 8.3c.2-.5.5-.5.8-.5h.5c.2 0 .4 0 .6.5l.7 1.6c.1.2.1.4 0 .6l-.4.6c-.1.2-.1.4 0 .6.6 1 1.4 1.8 2.5 2.4.2.1.4.1.6-.1l.5-.6c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.3.6-.2.8-.9 1.5-1.8 1.5-2.9-.2-5.5-2.6-6.1-5.3-.1-.6.1-1.6.6-2.4z" fill="currentColor"/></svg>
+                Enviar por WhatsApp
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 

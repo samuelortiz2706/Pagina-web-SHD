@@ -68,6 +68,70 @@
     protForm.addEventListener("change", updateProtector);
     protForm.addEventListener("submit", (e) => e.preventDefault());
     updateProtector();
+
+    // "Cotizar mi protector": llenar el formulario de Contacto con la selección
+    const protCta = document.getElementById("protector-cta");
+    if (protCta) protCta.addEventListener("click", () => {
+      const talla = protForm.querySelector('input[name="talla"]:checked');
+      const filtro = protForm.querySelector('input[name="filtro"]:checked');
+      const interes = document.getElementById("cf-interes");
+      const mensaje = document.getElementById("cf-mensaje");
+      if (interes) interes.value = "Protector auditivo";
+      if (mensaje && talla && filtro) {
+        mensaje.value = "Hola, quiero cotizar el Protector SHD: talla " + talla.value + ", reducción " + filtro.value + ".";
+      }
+    });
+  }
+
+  /* ---------- Contacto: armar el mensaje y abrir WhatsApp ---------- */
+  const contactForm = document.getElementById("contact-form");
+  if (contactForm) {
+    const status = document.getElementById("cf-status");
+    const setStatus = (text, type) => {
+      status.textContent = text;
+      status.className = "contact-form__status" + (type ? " is-" + type : "");
+    };
+
+    contactForm.addEventListener("input", (e) => {
+      const field = e.target.closest(".field");
+      if (field) field.classList.remove("is-invalid");
+    });
+
+    contactForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const data = new FormData(contactForm);
+      const get = (k) => String(data.get(k) || "").trim();
+
+      // Validar campos obligatorios
+      let firstInvalid = null;
+      ["nombre", "mensaje"].forEach((k) => {
+        const input = contactForm.elements[k];
+        const empty = !get(k);
+        input.closest(".field").classList.toggle("is-invalid", empty);
+        if (empty && !firstInvalid) firstInvalid = input;
+      });
+      if (firstInvalid) {
+        setStatus("Completa tu nombre y el mensaje.", "error");
+        firstInvalid.focus();
+        return;
+      }
+
+      const lines = [
+        "Hola SHD, soy " + get("nombre") + (get("ciudad") ? " (" + get("ciudad") + ")" : "") + ".",
+        "Me interesa: " + get("interes") + ".",
+        "",
+        get("mensaje"),
+      ];
+      const text = lines.join("\n");
+      const number = (contactForm.dataset.whatsapp || "").replace(/\D/g, "");
+
+      if (!number) {
+        setStatus("Muy pronto podrás escribirnos por WhatsApp desde aquí. Mientras tanto, búscanos en Instagram: @audioservix_shd", "info");
+        return;
+      }
+      setStatus("");
+      window.open("https://wa.me/" + number + "?text=" + encodeURIComponent(text), "_blank", "noopener");
+    });
   }
 
   /* ---------- Subopciones (pestañas internas, ej. Soporte) ---------- */
