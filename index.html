@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SHD Monitors | Sound High Definition</title>
+  <meta name="description" content="SHD: monitores in-ear hechos estrictamente a la medida del oído para músicos profesionales y emergentes, DJs, intérpretes y aficionados al buen sonido.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============ ENCABEZADO / NAVEGACIÓN ============ -->
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#quienes-somos" data-link aria-label="SHD – Inicio">
+        <picture>
+          <source srcset="assets/img/logo-shd-mark.webp" type="image/webp">
+          <img src="assets/img/logo-shd-mark.png" alt="SHD" width="400" height="133">
+        </picture>
+      </a>
+
+      <nav class="nav__menu" id="menu" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a href="#quienes-somos" data-link>¿Quiénes somos?</a></li>
+          <li><a href="#monitores-a-la-medida" data-link>Monitores a la medida</a></li>
+          <li><a href="#productos" data-link>Productos</a></li>
+          <li><a href="#galeria" data-link>Galería</a></li>
+          <li><a href="#soporte" data-link>Soporte</a></li>
+        </ul>
+        <a class="btn btn--yellow nav__cta" href="#contacto" data-link>Contacto</a>
+      </nav>
+
+      <button class="nav__toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="app">
+
+    <!-- =====================================================
+         PESTAÑA 1: ¿QUIÉNES SOMOS?  (vista inicial)
+         Contenido tomado del cuaderno, sin agregar datos.
+         ===================================================== -->
+    <section class="view" id="quienes-somos" data-view>
+
+      <!-- Hero oscuro -->
+      <div class="hero">
+        <div class="container hero__grid">
+          <div class="hero__text reveal">
+            <p class="eyebrow">Sound high definition · Monitors</p>
+            <h1 class="hero__title">¿Quiénes<br>somos?</h1>
+            <p class="hero__lead">
+              <strong>SHD</strong> nace dando una solución real a músicos profesionales y emergentes,
+              DJs, aficionados al buen sonido e intérpretes.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--yellow" href="#monitores-a-la-medida" data-link>Cómo se hacen</a>
+              <a class="btn btn--ghost" href="#hechos-a-la-medida">Conoce más</a>
+            </div>
+          </div>
+
+          <div class="hero__logo reveal reveal--delay">
+            <div class="logo-card">
+              <picture>
+                <source srcset="assets/img/logo-shd.webp" type="image/webp">
+                <img src="assets/img/logo-shd.png" alt="SHD – Sound high definition. Monitors" width="900" height="487">
+              </picture>
+            </div>
+          </div>
+        </div>
+        <div class="stripe" aria-hidden="true"></div>
+      </div>
+
+      <!-- Para quién es SHD -->
+      <div class="band band--light">
+        <div class="container">
+          <h2 class="section-title reveal">Una solución real para</h2>
+          <ul class="audience">
+            <li class="audience__item reveal">
+              <span class="audience__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><path d="M30 6v24.5a7 7 0 1 1-4-6.3V12l-10 2.5V34a7 7 0 1 1-4-6.3V11.5L30 6z"/></svg>
+              </span>
+              <h3>Músicos profesionales</h3>
+            </li>
+            <li class="audience__item reveal">
+              <span class="audience__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><path d="M24 4l5.6 12.4L43 18l-10 9.2 2.7 13.3L24 33.8 12.3 40.5 15 27.2 5 18l13.4-1.6z"/></svg>
+              </span>
+              <h3>Músicos emergentes</h3>
+            </li>
+            <li class="audience__item reveal">
+              <span class="audience__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="19" fill="none" stroke-width="4"/><circle cx="24" cy="24" r="6"/><path d="M36 8l6-2-2 6-9 9-3-3z"/></svg>
+              </span>
+              <h3>DJs</h3>
+            </li>
+            <li class="audience__item reveal">
+              <span class="audience__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><path d="M24 6C13 6 6 14 6 25v11a6 6 0 0 0 6 6h4V28h-6v-3c0-9 5.6-15 14-15s14 6 14 15v3h-6v14h4a6 6 0 0 0 6-6V25C42 14 35 6 24 6z"/></svg>
+              </span>
+              <h3>Aficionados al buen sonido</h3>
+            </li>
+            <li class="audience__item reveal">
+              <span class="audience__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><rect x="17" y="4" width="14" height="24" rx="7"/><path d="M11 22a13 13 0 0 0 26 0" fill="none" stroke-width="4"/><path d="M22 35h4v7h-4z"/><path d="M15 42h18v3H15z"/></svg>
+              </span>
+              <h3>Intérpretes</h3>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Hechos a la medida del oído -->
+      <div class="band band--dark" id="hechos-a-la-medida">
+        <div class="container split">
+          <div class="split__text reveal">
+            <p class="eyebrow">Monitores SHD</p>
+            <h2 class="section-title section-title--light section-title--left">Hechos estrictamente a la medida del oído</h2>
+            <p>
+              Los monitores SHD se hacen estrictamente a la medida del oído. Para ello se toma
+              una impresión que nos permite trabajar la forma con mucha precisión.
+            </p>
+            <p>Con este procedimiento podemos garantizar:</p>
+          </div>
+
+          <div class="features">
+            <article class="feature-card reveal">
+              <span class="feature-card__num">01</span>
+              <h3>Comodidad</h3>
+            </article>
+            <article class="feature-card reveal">
+              <span class="feature-card__num">02</span>
+              <h3>Calidad en sonido</h3>
+            </article>
+            <article class="feature-card feature-card--accent reveal">
+              <span class="feature-card__num">03</span>
+              <h3>Atenuación</h3>
+              <p class="feature-card__stat">de al menos <strong>26&nbsp;dB</strong></p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Llamado a la acción (estilo "Need help?") -->
+      <div class="cta">
+        <div class="container cta__inner reveal">
+          <h2 class="cta__title">Monitores a la medida</h2>
+          <p class="cta__text">Descubre cómo se hacen, paso a paso.</p>
+          <a class="btn btn--yellow" href="#monitores-a-la-medida" data-link>Cómo se hacen</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PESTAÑA 2: MONITORES A LA MEDIDA
+         ===================================================== -->
+    <section class="view" id="monitores-a-la-medida" data-view hidden>
+      <div class="page-head">
+        <div class="container">
+          <p class="eyebrow">Monitores a la medida</p>
+          <h1 class="page-head__title">Cómo se hacen</h1>
+        </div>
+        <div class="stripe" aria-hidden="true"></div>
+      </div>
+
+      <div class="band band--light">
+        <div class="container">
+          <ol class="steps">
+            <li class="step reveal">
+              <span class="step__num">1</span>
+              <div>
+                <h3>Toma de impresiones</h3>
+                <p>Normalmente se realizan en un consultorio.</p>
+              </div>
+            </li>
+            <!-- PENDIENTE: agregar los siguientes pasos del proceso (2, 3, ...) -->
+            <li class="step step--pending reveal">
+              <span class="step__num">2</span>
+              <div>
+                <h3>Próximamente</h3>
+                <p>Estamos preparando la información de los siguientes pasos.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PESTAÑAS PREPARADAS (sin contenido todavía)
+         Reemplazar el bloque .placeholder por el contenido real.
+         ===================================================== -->
+    <section class="view" id="productos" data-view hidden>
+      <div class="page-head">
+        <div class="container"><p class="eyebrow">SHD Monitors</p><h1 class="page-head__title">Productos</h1></div>
+        <div class="stripe" aria-hidden="true"></div>
+      </div>
+      <div class="band band--light"><div class="container placeholder">Contenido próximamente.</div></div>
+    </section>
+
+    <section class="view" id="galeria" data-view hidden>
+      <div class="page-head">
+        <div class="container"><p class="eyebrow">SHD Monitors</p><h1 class="page-head__title">Galería</h1></div>
+        <div class="stripe" aria-hidden="true"></div>
+      </div>
+      <div class="band band--light"><div class="container placeholder">Contenido próximamente.</div></div>
+    </section>
+
+    <section class="view" id="soporte" data-view hidden>
+      <div class="page-head">
+        <div class="container"><p class="eyebrow">SHD Monitors</p><h1 class="page-head__title">Soporte</h1></div>
+        <div class="stripe" aria-hidden="true"></div>
+      </div>
+      <div class="band band--light"><div class="container placeholder">Contenido próximamente.</div></div>
+    </section>
+
+    <section class="view" id="contacto" data-view hidden>
+      <div class="page-head">
+        <div class="container"><p class="eyebrow">SHD Monitors</p><h1 class="page-head__title">Contacto</h1></div>
+        <div class="stripe" aria-hidden="true"></div>
+      </div>
+      <div class="band band--light"><div class="container placeholder">Contenido próximamente.</div></div>
+    </section>
+  </main>
+
+  <!-- ============ PIE DE PÁGINA ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h4>SHD</h4>
+          <ul>
+            <li><a href="#quienes-somos" data-link>¿Quiénes somos?</a></li>
+            <li><a href="#monitores-a-la-medida" data-link>Monitores a la medida</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Explorar</h4>
+          <ul>
+            <li><a href="#productos" data-link>Productos</a></li>
+            <li><a href="#galeria" data-link>Galería</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Ayuda</h4>
+          <ul>
+            <li><a href="#soporte" data-link>Soporte</a></li>
+            <li><a href="#contacto" data-link>Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__brand">
+        <picture>
+          <source srcset="assets/img/logo-shd.webp" type="image/webp">
+          <img src="assets/img/logo-shd.png" alt="SHD – Sound high definition. Monitors" width="900" height="487" loading="lazy">
+        </picture>
+      </div>
+
+      <div class="footer__bottom">
+        <span>Sound high definition. Monitors</span>
+        <span>© <span id="year">2026</span> SHD. Todos los derechos reservados.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
