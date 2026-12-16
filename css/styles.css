@@ -2,13 +2,14 @@
    SHD Monitors – Hoja de estilos principal
    Paleta y tipografía basadas en el referente:
    barra negra fija, titulares condensados en mayúsculas,
-   acento amarillo, secciones oscuras/claras alternadas.
+   acento azul (#0062CC), secciones oscuras/claras alternadas.
    ========================================================= */
 
 :root {
   /* Colores */
-  --c-yellow: #ffc600;
-  --c-yellow-hover: #f7d348;
+  --c-accent: #0062cc;        /* color secundario */
+  --c-accent-hover: #0052ab;  /* un poco más oscuro para hover */
+  --c-on-accent: #ffffff;     /* texto sobre el color secundario */
   --c-black: #000000;
   --c-ink: #020303;
   --c-dark: #080b12;
@@ -65,7 +66,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   font-size: clamp(14px, 1.4vw, 18px);
   letter-spacing: .28em;
   text-transform: uppercase;
-  color: var(--c-yellow);
+  color: var(--c-accent);
   margin-bottom: 18px;
 }
 
@@ -87,8 +88,8 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   transition: background-color .25s var(--ease), color .25s var(--ease), transform .25s var(--ease), border-color .25s;
 }
 .btn:hover { transform: translateY(-2px); }
-.btn--yellow { background: var(--c-yellow); color: var(--c-black); }
-.btn--yellow:hover { background: var(--c-yellow-hover); }
+.btn--accent { background: var(--c-accent); color: var(--c-on-accent); }
+.btn--accent:hover { background: var(--c-accent-hover); }
 .btn--ghost { border-color: rgba(255, 255, 255, .5); color: var(--c-white); }
 .btn--ghost:hover { border-color: var(--c-white); background: rgba(255, 255, 255, .08); }
 
@@ -142,12 +143,12 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   position: absolute;
   left: 0; right: 0; bottom: 0;
   height: 2px;
-  background: var(--c-yellow);
+  background: var(--c-accent);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform .3s var(--ease);
 }
-.nav__list a:hover, .nav__list a.is-active { color: var(--c-yellow); }
+.nav__list a:hover, .nav__list a.is-active { color: var(--c-accent); }
 .nav__list a:hover::after, .nav__list a.is-active::after { transform: scaleX(1); }
 
 .nav__toggle {
@@ -169,7 +170,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .view { animation: viewIn .5s var(--ease); }
 @keyframes viewIn { from { opacity: 0; } to { opacity: 1; } }
 
-/* ---------- Franja diagonal amarilla (firma visual del referente) ---------- */
+/* ---------- Franja diagonal de color secundario (firma visual del referente) ---------- */
 .stripe {
   position: absolute;
   left: -5%; right: -5%;
@@ -177,7 +178,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   height: 90px;
   pointer-events: none;
   background:
-    linear-gradient(176deg, transparent 0 46%, var(--c-yellow) 46.3% 54%, var(--c-light) 54.3% 100%);
+    linear-gradient(176deg, transparent 0 46%, var(--c-accent) 46.3% 54%, var(--c-light) 54.3% 100%);
 }
 
 /* ---------- Hero ---------- */
@@ -185,7 +186,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   position: relative;
   overflow: hidden;
   background:
-    radial-gradient(60% 70% at 78% 45%, rgba(255, 198, 0, .14), transparent 70%),
+    radial-gradient(60% 70% at 78% 45%, rgba(0, 98, 204, .22), transparent 70%),
     var(--c-dark);
   color: var(--c-white);
   padding: clamp(56px, 8vw, 110px) 0 clamp(120px, 14vw, 180px);
@@ -264,7 +265,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   border-radius: 50%;
   background: var(--c-black);
 }
-.audience__icon svg { width: 34px; height: 34px; fill: var(--c-yellow); stroke: var(--c-yellow); stroke-width: 0; }
+.audience__icon svg { width: 34px; height: 34px; fill: var(--c-accent); stroke: var(--c-accent); stroke-width: 0; }
 .audience__icon svg [fill="none"] { fill: none; stroke-width: 4; }
 .audience__item h3 { font-size: 24px; text-transform: uppercase; line-height: 1.05; }
 
@@ -298,8 +299,8 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   color: var(--c-muted);
 }
 .feature-card h3 { font-size: clamp(30px, 3.4vw, 42px); text-transform: uppercase; letter-spacing: -.01em; }
-.feature-card--accent { background: var(--c-yellow); }
-.feature-card--accent .feature-card__num { color: rgba(0, 0, 0, .55); }
+.feature-card--accent { background: var(--c-accent); color: var(--c-on-accent); }
+.feature-card--accent .feature-card__num { color: rgba(255, 255, 255, .7); }
 .feature-card__stat {
   flex-basis: 100%;
   margin: 4px 0 0 48px;
@@ -313,10 +314,10 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   margin-left: 6px;
 }
 
-/* CTA amarillo sobre negro ("Need help?") */
+/* CTA en color secundario sobre negro ("Need help?") */
 .cta {
   background:
-    linear-gradient(115deg, rgba(255, 198, 0, .1), transparent 40%),
+    linear-gradient(115deg, rgba(0, 98, 204, .18), transparent 40%),
     var(--c-black);
   color: var(--c-white);
   padding: clamp(72px, 9vw, 120px) 0;
@@ -324,7 +325,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 }
 .cta__title {
   font-size: clamp(44px, 6vw, 64px);
-  color: var(--c-yellow);
+  color: var(--c-accent);
   text-transform: uppercase;
   margin-bottom: 16px;
 }
@@ -371,7 +372,8 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   width: 64px; height: 64px;
   margin-bottom: 22px;
   border-radius: 50%;
-  background: var(--c-yellow);
+  background: var(--c-accent);
+  color: var(--c-on-accent);
   font-family: var(--f-display);
   font-weight: 800;
   font-size: 34px;
@@ -534,7 +536,8 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   margin-top: 26px;
   padding: 20px 22px;
   border-radius: 14px;
-  background: var(--c-yellow);
+  background: var(--c-accent);
+  color: var(--c-on-accent);
 }
 .spec-sheet__price > span {
   font-family: var(--f-display);
@@ -542,7 +545,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   font-size: 22px;
   text-transform: uppercase;
 }
-.spec-sheet__price small { color: rgba(0, 0, 0, .65); }
+.spec-sheet__price small { color: rgba(255, 255, 255, .8); }
 
 .credits {
   margin: 40px auto 0;
