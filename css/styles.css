@@ -380,11 +380,14 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .step p { margin: 0; font-size: 18px; color: #3a3d42; max-width: 36ch; }
 
 /* ---------- Productos ---------- */
+/* Tarjetas en fila flexible: caben 5 en escritorio y las que bajan de línea quedan centradas */
 .products {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
 }
+.products > .product-card { flex: 1 1 190px; max-width: 300px; }
 .product-card {
   display: flex;
   flex-direction: column;
@@ -616,7 +619,6 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   .nav__list { gap: 20px; }
   .nav__list a { font-size: 17px; }
   .audience { grid-template-columns: repeat(3, 1fr); }
-  .products { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 960px) {
@@ -652,7 +654,6 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   .spec-sheet { grid-template-columns: 1fr; }
   .spec-sheet:nth-child(even) .spec-sheet__media { order: 0; }
   .spec-sheet__media img { aspect-ratio: 4 / 3; }
-  .products { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .step:nth-child(even) .step__media { order: 0; }
   .hero__logo { max-width: 520px; }
 }
@@ -664,7 +665,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   .audience__item h3 { font-size: 21px; }
   .footer__cols { grid-template-columns: 1fr 1fr; }
   .step__num { width: 52px; height: 52px; font-size: 28px; margin-bottom: 16px; }
-  .products { grid-template-columns: 1fr; }
+  .products > .product-card { max-width: none; }
   .specs div { grid-template-columns: 1fr; gap: 2px; }
   .feature-card { padding: 22px 22px; }
   .feature-card__stat { margin-left: 0; }
