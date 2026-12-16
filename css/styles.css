@@ -634,25 +634,16 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   background: var(--c-accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 16px no-repeat;
 }
 
-/* Ilustración del microscopio */
+/* Ilustración del microscopio (estilo logo) */
 .support__art {
   margin: 0;
-  aspect-ratio: 1;
   display: grid;
   place-items: center;
-  border-radius: var(--radius-lg);
-  background:
-    radial-gradient(60% 60% at 50% 45%, rgba(0, 98, 204, .35), transparent 70%),
-    var(--c-dark);
-  overflow: hidden;
 }
-.microscope { width: 78%; height: auto; }
-.ms-halo { fill: none; stroke: rgba(255, 255, 255, .08); stroke-width: 2; stroke-dasharray: 6 10; }
-.ms-body { fill: #e9ecf2; }
-.ms-accent { fill: var(--c-accent); }
-.ms-dark { fill: #1f2733; }
-.ms-arm { fill: none; stroke: #e9ecf2; stroke-width: 22; stroke-linecap: round; }
-.ms-spark { fill: rgba(255, 255, 255, .55); }
+.microscope { width: min(100%, 380px); height: auto; filter: drop-shadow(0 24px 40px rgba(0, 98, 204, .28)); }
+.ms-badge { fill: var(--c-accent); }
+.ms-glyph { fill: var(--c-white); }
+.ms-arm { fill: none; stroke: var(--c-white); stroke-width: 13; stroke-linecap: round; }
 @media (prefers-reduced-motion: no-preference) {
   .microscope { animation: float 6s ease-in-out infinite; }
   @keyframes float { 50% { transform: translateY(-8px); } }
