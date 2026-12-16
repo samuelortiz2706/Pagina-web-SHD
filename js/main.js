@@ -42,12 +42,47 @@
     const view = target.matches("[data-view]") ? target : target.closest("[data-view]");
     if (!view) return;
     showView(view.id);
+    // Si el enlace apunta a una subopción (ej. #soporte-reparacion), abrirla
+    const panel = target.closest(".subpanel");
+    if (panel) showSubpanel(panel.id);
     if (view === target) {
       window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });
     } else {
       requestAnimationFrame(() => target.scrollIntoView({ behavior: "smooth" }));
     }
   }
+
+  /* ---------- Subopciones (pestañas internas, ej. Soporte) ---------- */
+  function showSubpanel(id) {
+    const panel = document.getElementById(id);
+    if (!panel) return;
+    const list = panel.parentElement.querySelector('[role="tablist"]');
+    if (!list) return;
+    list.querySelectorAll('[role="tab"]').forEach((btn) => {
+      const on = btn.getAttribute("aria-controls") === id;
+      btn.classList.toggle("is-active", on);
+      btn.setAttribute("aria-selected", String(on));
+      btn.tabIndex = on ? 0 : -1;
+      const p = document.getElementById(btn.getAttribute("aria-controls"));
+      if (p) p.hidden = !on;
+    });
+    observeReveals();
+  }
+
+  document.addEventListener("click", (e) => {
+    const tab = e.target.closest('.subnav [role="tab"]');
+    if (tab) showSubpanel(tab.getAttribute("aria-controls"));
+  });
+
+  // Flechas izquierda/derecha para moverse entre subopciones
+  document.addEventListener("keydown", (e) => {
+    const tab = e.target.closest && e.target.closest('.subnav [role="tab"]');
+    if (!tab || (e.key !== "ArrowRight" && e.key !== "ArrowLeft")) return;
+    const tabs = Array.from(tab.parentElement.querySelectorAll('[role="tab"]'));
+    const next = tabs[(tabs.indexOf(tab) + (e.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length];
+    next.focus();
+    showSubpanel(next.getAttribute("aria-controls"));
+  });
 
   document.addEventListener("click", (e) => {
     const link = e.target.closest('a[href^="#"]');

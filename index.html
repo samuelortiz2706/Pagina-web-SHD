@@ -593,10 +593,84 @@
 
     <section class="view" id="soporte" data-view hidden>
       <div class="page-head">
-        <div class="container"><p class="eyebrow">SHD Monitors</p><h1 class="page-head__title">Soporte</h1></div>
+        <div class="container"><p class="eyebrow">Monitores SHD</p><h1 class="page-head__title">Soporte</h1></div>
         <div class="stripe" aria-hidden="true"></div>
       </div>
-      <div class="band band--light"><div class="container placeholder">Contenido próximamente.</div></div>
+
+      <div class="band band--light">
+        <div class="container">
+
+          <!-- ============================================================
+               SUBOPCIONES DE SOPORTE
+               Para agregar una nueva:
+               1. Copia un <button class="subnav__btn"> y cambia su texto,
+                  su id y su aria-controls (ej. "soporte-garantia").
+               2. Copia un <div class="subpanel"> con id igual al aria-controls,
+                  ponle hidden y aria-labelledby con el id del botón.
+               ============================================================ -->
+          <div class="subnav" role="tablist" aria-label="Opciones de soporte">
+            <button class="subnav__btn is-active" id="tab-reparacion" role="tab"
+                    aria-selected="true" aria-controls="soporte-reparacion">Reparación y mantenimiento</button>
+          </div>
+
+          <!-- Subopción 1: Reparación y mantenimiento -->
+          <div class="subpanel" id="soporte-reparacion" role="tabpanel" aria-labelledby="tab-reparacion">
+            <div class="support">
+              <div class="support__text reveal">
+                <p class="eyebrow eyebrow--dark">Reparación y mantenimiento</p>
+                <h2 class="support__title">Mantenimiento de tus in-ears</h2>
+                <p>
+                  Los monitores in-ear están expuestos todos los días a la humedad del ambiente y al sudor.
+                  Con el tiempo, esto desgasta sus componentes internos y afecta el sonido y la durabilidad.
+                  Por eso recomendamos un mantenimiento periódico que incluye:
+                </p>
+                <ul class="checklist">
+                  <li>Cambio del cableado interno y revisión de soldaduras</li>
+                  <li>Reemplazo del conector (socket) de contacto</li>
+                  <li>Cambio de filtros</li>
+                  <li>Limpieza o reemplazo de los tubos acústicos</li>
+                </ul>
+                <p class="support__close">
+                  Así tus in-ears mantienen un sonido limpio y funcionan bien por mucho más tiempo.
+                </p>
+              </div>
+
+              <!-- Ilustración: microscopio (SVG, se puede cambiar por una foto) -->
+              <figure class="support__art reveal reveal--delay" aria-hidden="true">
+                <svg viewBox="0 0 240 280" class="microscope">
+                  <circle cx="120" cy="140" r="112" class="ms-halo"/>
+                  <!-- base -->
+                  <rect x="46" y="232" width="148" height="20" rx="8" class="ms-body"/>
+                  <rect x="70" y="222" width="100" height="14" rx="5" class="ms-body"/>
+                  <!-- brazo -->
+                  <path d="M150 224 C 178 200, 182 150, 160 110" class="ms-arm"/>
+                  <!-- platina y muestra -->
+                  <rect x="62" y="168" width="104" height="12" rx="4" class="ms-body"/>
+                  <rect x="88" y="161" width="52" height="7" rx="2" class="ms-accent"/>
+                  <circle cx="114" cy="164.5" r="3" class="ms-dark"/>
+                  <!-- tubo inclinado con ocular y objetivo -->
+                  <g transform="rotate(-28 128 100)">
+                    <rect x="110" y="44" width="36" height="96" rx="8" class="ms-body"/>
+                    <rect x="114" y="20" width="28" height="28" rx="5" class="ms-accent"/>
+                    <rect x="108" y="16" width="40" height="9" rx="4" class="ms-body"/>
+                    <rect x="117" y="138" width="22" height="22" rx="4" class="ms-accent"/>
+                    <rect x="121" y="158" width="14" height="10" rx="3" class="ms-dark"/>
+                    <rect x="114" y="72" width="28" height="6" rx="3" class="ms-dark"/>
+                  </g>
+                  <!-- perillas de enfoque -->
+                  <circle cx="168" cy="150" r="13" class="ms-accent"/>
+                  <circle cx="168" cy="150" r="5" class="ms-dark"/>
+                  <!-- destellos -->
+                  <path d="M52 70 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" class="ms-spark"/>
+                  <path d="M196 196 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" class="ms-spark"/>
+                  <circle cx="200" cy="66" r="4" class="ms-spark"/>
+                </svg>
+              </figure>
+            </div>
+          </div>
+
+        </div>
+      </div>
     </section>
 
     <section class="view" id="contacto" data-view hidden>
