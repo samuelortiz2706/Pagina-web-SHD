@@ -52,6 +52,24 @@
     }
   }
 
+  /* ---------- Modo oscuro ---------- */
+  const themeBtn = document.getElementById("themeToggle");
+  if (themeBtn) {
+    const syncThemeBtn = () => {
+      const dark = document.documentElement.getAttribute("data-theme") === "dark";
+      themeBtn.setAttribute("aria-pressed", String(dark));
+      themeBtn.setAttribute("aria-label", dark ? "Activar modo claro" : "Activar modo oscuro");
+      themeBtn.title = dark ? "Modo claro" : "Modo oscuro";
+    };
+    themeBtn.addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      try { localStorage.setItem("shd-theme", next); } catch (e) {}
+      syncThemeBtn();
+    });
+    syncThemeBtn();
+  }
+
   /* ---------- Protector personalizable: talla y reducción ---------- */
   const protForm = document.getElementById("protector-form");
   if (protForm) {
